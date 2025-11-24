@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="title" content="Vexmo Digital — Digital Marketing for Doctors, Lawyers & Small Businesses" />
+    <meta name="description" content="Vexmo Digital helps doctors, lawyers and small businesses attract more clients with websites, SEO, Google & Meta ads, and marketing automation." />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.vexmodigital.com/" />
+    <meta property="og:title" content="Vexmo Digital — Digital Marketing for Doctors, Lawyers & Small Businesses" />
+    <meta property="og:description" content="Vexmo Digital helps doctors, lawyers and small businesses attract more clients with websites, SEO, Google & Meta ads, and marketing automation." />
+    <meta property="og:image" content="https://www.vexmodigital.com/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.vexmodigital.com/" />
+    <meta property="twitter:title" content="Vexmo Digital — Digital Marketing for Doctors, Lawyers & Small Businesses" />
+    <meta property="twitter:description" content="Vexmo Digital helps doctors, lawyers and small businesses attract more clients with websites, SEO, Google & Meta ads, and marketing automation." />
+    <meta property="twitter:image" content="https://www.vexmodigital.com/og-image.jpg" />
+
+    <title>Vexmo Digital</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap"
+        rel="stylesheet"
+    />
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'midnight-black': '#0D0D0F',
+                        'steel-grey': '#2A2A2E',
+                        'carbon-blue': '#1C2A3A',
+                        'neon-cyan': '#10E6E2',
+                        'royal-neon-blue': '#006BFF',
+                        'platinum-grey': '#E0E0E0',
+                        'white-smoke': '#F5F5F5',
+                        'dark-text': '#A0A0A0', // Slightly lighter grey for body text on dark background
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'Roboto', 'sans-serif'],
+                        heading: ['Montserrat', 'Poppins', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'card': '8px',
+                        'button': '4px',
+                    },
+                    spacing: {
+                        '4': '4px',
+                        '8': '8px',
+                        '16': '16px',
+                        '24': '24px',
+                        '32': '32px',
+                    },
+                },
+            },
+            darkMode: 'class', // Enable dark mode based on 'dark' class on <html>
+        };
+    </script>
+    <style>
+        /* Basic scroll behavior for anchor links */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            @apply bg-midnight-black text-white-smoke font-sans;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            @apply font-heading font-extrabold;
+        }
+        /* Custom scrollbar for better aesthetics on dark theme */
+        body::-webkit-scrollbar {
+            width: 8px;
+        }
+        body::-webkit-scrollbar-track {
+            background: #2A2A2E; /* steel-grey */
+        }
+        body::-webkit-scrollbar-thumb {
+            background-color: #1C2A3A; /* carbon-blue */
+            border-radius: 4px;
+        }
+        body::-webkit-scrollbar-thumb:hover {
+            background-color: #006BFF; /* royal-neon-blue */
+        }
+
+        /* Animations */
+        @keyframes glowing {
+            0% {
+                box-shadow: 0 0 5px rgba(16, 230, 226, 0.4), 0 0 10px rgba(0, 107, 255, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 15px rgba(16, 230, 226, 0.7), 0 0 25px rgba(0, 107, 255, 0.7);
+            }
+            100% {
+                box-shadow: 0 0 5px rgba(16, 230, 226, 0.4), 0 0 10px rgba(0, 107, 255, 0.4);
+            }
+        }
+        .animate-glowing-hover:hover {
+            animation: glowing 1.5s infinite;
+        }
+    </style>
+    <!-- Google Analytics / GTM stub -->
+    <script>
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-XXXXXXX'); // Replace GTM-XXXXXXX with your actual GTM ID
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react-dom": "https://aistudiocdn.com/react-dom@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+</head>
+<body class="dark bg-midnight-black text-white-smoke font-sans">
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
